@@ -1,0 +1,6 @@
+{
+  "name": "FatooraAI - AI Invoice & Accounting SaaS",
+  "description": "Enterprise AI-powered invoice management, OCR data extraction, cost center distribution, financial reporting, team permissions, and smart expense predictions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
